@@ -4,7 +4,7 @@
 - **Event:** Build Break
 - **What it does:** Shared boards where people clip public pages and leave notes and comments beside them.
 - **Live app:** https://greedy-squirrel-937.convex.site
-- **Repo:** private
+- **Repo:** https://github.com/duneon97/clipwell (public)
 - **Frontend:** Convex static hosting
 - **Convex deployment:** https://greedy-squirrel-937.convex.cloud
 - **Components:** @convex-dev/static-hosting
